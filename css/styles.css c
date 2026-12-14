@@ -1,0 +1,116 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #243047;
+  line-height: 1.6;
+}
+
+.header {
+  background: #2457c5;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+.container h2 {
+  margin-bottom: 20px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccd3df;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+button {
+  background: #2457c5;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #173e91;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.service-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px #00000012;
+}
+
+.service-card h3 {
+  color: #2457c5;
+  margin-bottom: 8px;
+}
+
+.service-card p {
+  margin: 6px 0;
+}
+
+#emptyState {
+  text-align: center;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+#emptyState button {
+  max-width: 200px;
+  margin-top: 15px;
+}
+
+#resultCount {
+  margin: 15px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #667085;
+}
+
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 26px;
+  }
+
+  .container {
+    width: 94%;
+  }
+}
