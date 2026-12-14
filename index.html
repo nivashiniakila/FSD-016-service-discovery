@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Discovery</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <h1>ServiceHub</h1>
+    <p>Find the right service for you</p>
+  </header>
+
+  <main class="container">
+    <h2>Explore Services</h2>
+
+    <div class="filters">
+      <input type="search" id="searchInput"
+        placeholder="Search services...">
+
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+      </select>
+
+      <select id="sortSelect">
+        <option value="name-asc">Name: A to Z</option>
+        <option value="name-desc">Name: Z to A</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="rating-desc">Highest Rating</option>
+      </select>
+
+      <button id="clearFilters" type="button">
+        Clear Filters
+      </button>
+    </div>
+
+    <p id="resultCount"></p>
+
+    <div id="serviceList" class="service-grid"></div>
+
+    <div id="emptyState" hidden>
+      <h3>No services found!</h3>
+      <p>Try another search or clear your filters.</p>
+      <button id="emptyClearFilters" type="button">
+        Show All Services
+      </button>
+    </div>
+
+    <p id="loadError" hidden>
+      Unable to load services. Please try again.
+    </p>
+  </main>
+
+  <footer>
+    <p>FSD-016 | Service Discovery Project</p>
+  </footer>
+
+</body>
+</html>
