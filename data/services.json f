@@ -1,0 +1,67 @@
+
+[
+  {
+    "id": 1,
+    "name": "Logo Design",
+    "category": "Design",
+    "description": "Professional logo design for businesses.",
+    "price": 1500,
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "name": "Website Development",
+    "category": "Development",
+    "description": "Responsive website development service.",
+    "price": 5000,
+    "rating": 4.9
+  },
+  {
+    "id": 3,
+    "name": "SEO Optimization",
+    "category": "Marketing",
+    "description": "Improve website search engine ranking.",
+    "price": 2500,
+    "rating": 4.5
+  },
+  {
+    "id": 4,
+    "name": "Mobile App Design",
+    "category": "Design",
+    "description": "Creative mobile application UI design.",
+    "price": 3000,
+    "rating": 4.7
+  },
+  {
+    "id": 5,
+    "name": "Social Media Marketing",
+    "category": "Marketing",
+    "description": "Social media campaigns for your brand.",
+    "price": 2000,
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "name": "E-commerce Website",
+    "category": "Development",
+    "description": "Online store development for businesses.",
+    "price": 7000,
+    "rating": 4.9
+  },
+  {
+    "id": 7,
+    "name": "Content Writing",
+    "category": "Writing",
+    "description": "SEO-friendly articles and website content.",
+    "price": 1200,
+    "rating": 4.4
+  },
+  {
+    "id": 8,
+    "name": "Business Website Content",
+    "category": "Writing",
+    "description": "Professional content for business websites.",
+    "price": 1800,
+    "rating": 4.6
+  }
+]
